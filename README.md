@@ -126,7 +126,7 @@ http://localhost:8501
 ```
 
 
-## Dashboard Preview (Add Screenshots Here)
+## Dashboard Preview
 
 Dashboard
 <img width="1295" height="693" alt="Screenshot 2026-02-08 at 12 40 55 PM" src="https://github.com/user-attachments/assets/f757219e-03e3-421d-ac1c-d633bd35a09e" />
